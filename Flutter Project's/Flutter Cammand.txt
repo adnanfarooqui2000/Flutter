@@ -1,0 +1,62 @@
+//Cammand To Start a Flutter :-
+1. flutter create (Creating AN App).
+2. Then run Cd {The app You Have Create}.
+3. Then Run The Cammand {Flutter Run}.
+4. Connected devices:
+Windows (desktop) • windows • windows-x64    • Microsoft Windows [Version 10.0.19045.5247]
+Chrome (web)      • chrome  • web-javascript • Google Chrome 131.0.6778.140
+Edge (web)        • edge    • web-javascript • Microsoft Edge 131.0.2903.99
+[1]: Windows (windows)
+[2]: Chrome (chrome)
+[3]: Edge (edge)
+#######################################################################################################################################################################
+//Cammand To Setup Flutter Projects :- 
+1. HOW TO BUILD A simple CONTAINER IN FLUTTER
+
+Container(
+widh:50,
+height:100,
+color: Colors.name of any color,
+)
+
+HOW TO BUILD A CONTAINER AND ADD TEXT IN IT FLUTTER
+Container(
+widh:50,
+height:100,
+color: Colors.name of any color,
+child: Text("write any thing in the container",style:TextStyle( fontSize: 20,fontWeight: FontWeight.w600,color: Colors.deepOrange,))//here we can also add some styleing for text
+)
+
+how to align multiplethings in a column or in a row
+
+syntext for Column and Row: - Column(children[jitna bhi kaam hum karenga sab children ke andar kar sakte hai jaab hum column ko use karenga to woh verticle main display karega]
+)
+
+Row:- Row(children[jitna bhi kaam hum karenga sab children ke andar kar sakte hai jaab hum Row ko use karenga to woh horizontal main display karega]
+)
+
+example for column
+Column( children[Container(
+widh:50,
+height:100,
+color: Colors.name of any color,
+),
+Container(
+widh:50,
+height:100,
+color: Colors.name of any color,
+)])
+
+
+
+example for Row
+Row( children[Container(
+widh:50,
+height:100,
+color: Colors.name of any color,
+),
+Container(
+widh:50,
+height:100,
+color: Colors.name of any color,
+)])
