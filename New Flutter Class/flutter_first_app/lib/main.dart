@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 
 void main() {
-  runApp(MaterialApp(
-    Cont();
+  runApp(const MaterialApp(
+    home: Cont();
   ));
 }
 class Cont extends StatelessWidget {
@@ -12,7 +12,7 @@ class Cont extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title:Text('') ,
+        title:const Text('') ,
       ),
       body: Container(),
     );

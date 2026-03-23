@@ -12,7 +12,7 @@ class DateTimeInfo extends StatelessWidget {
 
     return Column(
       children: [
-        Text(DateFormat("h:mm a").format(now),
+        Text(DateFormat("h:mm a").format(now!),
             style: const TextStyle(fontSize: 35)),
         const SizedBox(height: 10),
         Row(
