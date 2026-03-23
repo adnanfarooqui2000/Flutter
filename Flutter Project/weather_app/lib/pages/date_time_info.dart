@@ -9,7 +9,6 @@ class DateTimeInfo extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     DateTime? now = weather?.date;
-    if (now == null) return const SizedBox.shrink();
 
     return Column(
       children: [
